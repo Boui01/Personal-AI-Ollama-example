@@ -14,9 +14,6 @@ The project integrates **Angular**, **ASP.NET Core**, and **Ollama** to create a
 
 ![AI Chat Interface](docs/images/chat-interface.png)
 
-### Application Interface
-
-![Application Interface](docs/images/application-interface.png)
 
 ## Tech Stack
 
