@@ -1,0 +1,32 @@
+{
+  "Chat-interface": {
+    "primary": 1,
+    "nameTH": "หน้า Web Chat Personal AI",
+    "nameEN": "Web Chat Personal AI-interface:  ",
+    "Chat-interface/Begin-chat-interface.png": {
+      "primary": 1,
+      "th": "หน้าสำหรับแสดงเริ่มต้นตั้งค่า Path folder ก่อนพิมพ์คำถามและแก้ไขผ่านหลังบ้านที่เชื่อมกับ AI สำเร็จ",
+      "en": "A page for configuring the initial folder path, accessible via the backend, which is integrated with the  ​​system for managing and editing questions."
+    },
+    "Chat-interface/Chat-interface-text-hello-upper": {
+      "primary": 2,
+      "th": "หน้าสำหรับแสดงคำถามตัวอย่างเบื้องต้นสำหรับการใช้งานส่วนบน เช่น Hello",
+      "en": "Page for displaying sample initial questions for the upper part of the interface, such as Hello."
+    },
+    "Chat-interface/Chat-interface-text-hello-bottom": {
+      "primary": 3,
+      "th": "หน้าสำหรับแสดงคำถามตัวอย่างเบื้องต้นสำหรับการใช้งานส่วนล่าง",
+      "en": "Page for displaying sample initial question lowor."
+    }
+  },
+  "Code": {
+    "primary": 2,
+    "nameTH": "หน้าตัวอย่าง code backend",
+    "nameEN": "Example code backend",
+    "Chat-interface/Backend-code-example.png": {
+      "primary": 1,
+      "th": "หน้าสำหรับแสดงตัวอย่าง code controller หลังบ้านที่กำลังรันอยู่",
+      "en": "A page for previewing the backend controller code that is currently running."
+    }
+  }
+}
