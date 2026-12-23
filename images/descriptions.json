@@ -23,7 +23,7 @@
     "primary": 2,
     "nameTH": "หน้าตัวอย่าง code backend",
     "nameEN": "Example code backend",
-    "Chat-interface/Backend-code-example.png": {
+    "Code/Backend-code-example.png": {
       "primary": 1,
       "th": "หน้าสำหรับแสดงตัวอย่าง code controller หลังบ้านที่กำลังรันอยู่",
       "en": "A page for previewing the backend controller code that is currently running."
