@@ -2,21 +2,26 @@
   "Chat-interface": {
     "primary": 1,
     "nameTH": "หน้า Web Chat Personal AI",
-    "nameEN": "Web Chat Personal AI-interface:  ",
-    "Chat-interface/Begin-chat-interface.png": {
+    "nameEN": "Web Chat Personal AI Interface",
+    "Chat-interface/Chat-interface-01-welcome-connect.png": {
       "primary": 1,
-      "th": "หน้าสำหรับแสดงเริ่มต้นตั้งค่า Path folder ก่อนพิมพ์คำถามและแก้ไขผ่านหลังบ้านที่เชื่อมกับ AI สำเร็จ",
-      "en": "A page for configuring the initial folder path, accessible via the backend, which is integrated with the  ​​system for managing and editing questions."
+      "th": "หน้าเริ่มต้นของ Web Chat Personal AI (โมเดล qwen2.5-coder:7b, 4096 ctx) แสดงสถานะยังไม่เชื่อมต่อ Backend พร้อมปุ่มเชื่อมต่อ Backend ในเครื่อง ข้อความทักทายเริ่มต้น สวิตช์อนุญาตให้ AI เสนอแก้ไขไฟล์ได้ และช่องพิมพ์ข้อความ",
+      "en": "Initial welcome screen of the Personal AI web chat interface (model qwen2.5-coder:7b, 4096 ctx) showing the disconnected Backend status, button to connect to the local backend, greeting message, file-edit suggestion toggle, and chat input box."
     },
-    "Chat-interface/Chat-interface-text-hello-upper": {
+    "Chat-interface/Chat-interface-02-select-project-folder.png": {
       "primary": 2,
-      "th": "หน้าสำหรับแสดงคำถามตัวอย่างเบื้องต้นสำหรับการใช้งานส่วนบน เช่น Hello",
-      "en": "Page for displaying sample initial questions for the upper part of the interface, such as Hello."
+      "th": "หน้าต่างเลือกโปรเจกต์หลังเชื่อมต่อ Backend สำเร็จ (จุดสถานะสีเขียว) แสดงรายการโฟลเดอร์ที่อนุมัติ (Personal-AI-Ollama-example, 2.6 MB) พร้อมปุ่มเพิกถอน และช่องเพิ่มโฟลเดอร์ใหม่พร้อมปุ่มตรวจสอบ Path",
+      "en": "Project folder selector popover after connecting to the backend (green status indicator), displaying the approved folder (Personal-AI-Ollama-example, 2.6 MB) with a revoke button, plus an input to add a new folder and validate its path."
     },
-    "Chat-interface/Chat-interface-text-hello-bottom": {
+    "Chat-interface/Chat-interface-03-prompt-thinking.png": {
       "primary": 3,
-      "th": "หน้าสำหรับแสดงคำถามตัวอย่างเบื้องต้นสำหรับการใช้งานส่วนล่าง",
-      "en": "Page for displaying sample initial question lowor."
+      "th": "หน้าแชทขณะใช้งานหลังเลือกโฟลเดอร์ Personal-AI-Ollama-example แล้ว โดยผู้ใช้ส่งคำถาม \"ลองดูข้อมูลใน folder นี้ให้หน่อย\" และระบบกำลังแสดงสถานะ \"กำลังคิด...\" พร้อมปุ่มส่งที่เปลี่ยนเป็นสถานะรอ (...)",
+      "en": "Active chat view after selecting the Personal-AI-Ollama-example folder, where the user asks the AI to inspect the folder and the assistant displays a \"thinking...\" state with the send button in a loading state (...)."
+    },
+    "Chat-interface/Chat-interface-04-readme-summary.png": {
+      "primary": 4,
+      "th": "หน้าแชทแสดงคำตอบของ AI หลังผู้ใช้สั่งให้อ่านไฟล์ README.md โดยสรุปเนื้อหาเป็น 4 หัวข้อ (คำอธิบายสั้น, ชุดเทคโนโลยี, ฟีเจอร์หลัก, การเริ่มต้นใช้งาน) พร้อมปุ่ม \"ดูความคิดของ AI (1 ขั้นตอน)\" และ \"ดูคำถามที่ส่งให้ AI\"",
+      "en": "Chat response view after asking the AI to read README.md, summarizing the project in 4 sections (short description, tech stack, key features, getting started) along with buttons to inspect the AI's reasoning (1 step) and view the prompt sent to the model."
     }
   },
   "Code": {
